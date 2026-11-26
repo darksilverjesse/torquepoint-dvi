@@ -1,0 +1,11 @@
+TORQUEPOINT DVI WEBSITE — GITHUB PAGES
+
+1. Open https://github.com/darksilverjesse/torquepoint-dvi
+2. Add file → Upload files. Drag ALL contents of this extracted folder to the upload box, including privacy, support, delete-data, assets, index.html, styles.css, and .nojekyll. Do NOT upload this ZIP itself.
+3. Commit changes to main.
+4. Settings → Pages → Build and deployment → Source: Deploy from a branch; Branch: main; Folder: /(root); Save.
+5. Check https://darksilverjesse.github.io/torquepoint-dvi/privacy/ from a private/incognito window. Only paste into Google Play after it loads.
+
+Temporary support email included: capturepalsgame@gmail.com. You can replace it later in privacy/index.html, support/index.html, delete-data/index.html.
+
+The public site contains no shop data or app source.
