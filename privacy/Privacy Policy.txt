@@ -1,0 +1,185 @@
+# Privacy Policy — TorquePoint DVI
+
+**Effective Date:** November 26, 2026
+
+**Application:** TorquePoint DVI
+
+**Android Package:** com.darksilverjesse.torquepoint_dvi
+
+**Developer:** Darksilverjesse / TorquePoint DVI
+
+**Contact Email:** capturepalsgame@gmail.com
+
+## 1. Introduction
+
+TorquePoint DVI is a digital vehicle inspection application designed for automotive repair businesses, independent technicians, and authorized service personnel.
+
+The application enables technicians to document vehicle conditions, record inspection findings, capture photographs and videos, and synchronize inspection information with participating automotive repair shops.
+
+We respect the privacy of our users and the customers whose vehicles are inspected. This Privacy Policy explains what information TorquePoint DVI processes, how it is used, where it is stored, and how users may request access to or removal of their information.
+
+## 2. Information We Collect and Process
+
+Depending on the features used, TorquePoint DVI may process the following information:
+
+**Employee and Account Information**
+- Employee identifiers and display names
+- Authentication information and session identifiers
+- Associated automotive repair shop accounts
+- Saved shop connection settings
+
+**Vehicle and Inspection Information**
+- Vehicle Identification Numbers (VINs)
+- License plate numbers and states
+- Vehicle year, make, model, and mileage
+- Associated work-order numbers
+- Inspection results and condition ratings
+- Technician observations and recommendations
+- Inspection dates, timestamps, and audit information
+
+**Photographs and Videos**
+
+Authorized users may capture or select vehicle photographs and videos to document existing damage, mechanical conditions, repairs, and inspection findings.
+
+These images and recordings may incidentally contain personal belongings or other information visible inside or around a vehicle.
+
+Users are encouraged to avoid recording unrelated personal information.
+
+## 3. How Information Is Used
+
+Information processed through TorquePoint DVI is used to:
+
+- Authenticate authorized technicians and shop employees.
+- Identify vehicles and associate inspections with the correct work orders.
+- Document vehicle conditions, maintenance needs, and repair recommendations.
+- Capture and preserve photographic and video inspection evidence.
+- Synchronize inspections with the selected automotive repair shop.
+- Maintain inspection histories and audit records.
+- Help authorized service writers prepare customer-facing inspection reports.
+- Prevent duplicate uploads and incorrect shop associations.
+
+The inspected application does not contain advertising software or third-party behavioral analytics tracking.
+
+## 4. Information Storage and Security
+
+TorquePoint DVI is designed to operate with independently managed automotive repair shop servers.
+
+Each participating business maintains control over its employee accounts, inspection records, media files, and customer-report publication settings.
+
+**Offline Storage**
+
+Inspection drafts and associated media stored in the Android application's offline system use Android Keystore-backed encryption.
+
+**Server Storage**
+
+When an authorized user synchronizes an inspection, the information is transferred to the selected shop's server.
+
+TorquePoint DVI does not automatically upload all inspection records to a centralized TorquePoint-operated cloud database.
+
+**Network Security**
+
+The current application supports connections to trusted local shop networks and configured private remote connections.
+
+Some local network connections use HTTP and are not encrypted during transmission. Private HTTPS connections should be used for remote access.
+
+Users should not expose employee login services directly to the public internet.
+
+Although reasonable security measures are implemented, no electronic storage or transmission method can guarantee absolute security.
+
+## 5. Third-Party Services
+
+TorquePoint DVI may interact with external services when needed for specific features.
+
+**Vehicle Identification**
+
+When VIN decoding is requested, the entered VIN is transmitted to the National Highway Traffic Safety Administration (NHTSA) vPIC service to retrieve vehicle information.
+
+**Optional Networking and Storage Providers**
+
+Participating shops may independently configure private networking services, cloud backup providers, or other storage solutions.
+
+Any such provider may process information according to its own privacy policy and terms of service.
+
+The TorquePoint DVI public information website does not store vehicle inspection records.
+
+## 6. Customer Inspection Reports
+
+Authorized shop personnel may publish customer-facing inspection reports.
+
+Published reports may include:
+
+- Vehicle identification details
+- Inspection results and condition ratings
+- Technician findings and recommendations
+- Service-writer-reviewed notes
+- Selected photographs and videos
+
+The service writer or other authorized shop representative is responsible for reviewing the information before publication.
+
+Customer reports may be accessible through a shareable work-order URL without requiring a customer login.
+
+**Anyone who knows or guesses the URL of an actively published report may be able to view that report.**
+
+Employee login credentials, internal-only information, and inspection audit histories are not intended to be included in published customer reports.
+
+Authorized shop personnel may revoke published reports.
+
+## 7. Data Retention and Deletion
+
+**Device Information**
+
+Locally stored inspection drafts may be removed through the application's available deletion controls.
+
+Removing an offline draft does not automatically delete information previously synchronized to a shop server.
+
+Uninstalling the application or clearing its data may also remove locally stored information, including unsynchronized inspection evidence.
+
+**Shop Records**
+
+Each participating automotive repair business determines how long its inspection records, photographs, videos, and related documentation are retained, subject to applicable legal and business recordkeeping obligations.
+
+Employees and customers seeking correction, access, export, or deletion of shop-held inspection information should contact the automotive repair business responsible for those records.
+
+**Account Removal**
+
+Employee accounts are managed by their associated automotive repair shops. Employees may request account removal through the relevant shop administrator.
+
+For assistance identifying the appropriate process or for questions regarding information handled by the application publisher, contact:
+
+capturepalsgame@gmail.com
+
+Requests will be reviewed according to the information held, applicable requirements, and the responsibilities of the relevant shop and application publisher.
+
+## 8. Information Sharing
+
+Inspection information is transmitted to the automotive repair shop selected by the authorized user.
+
+Customer-facing inspection information is shared when an authorized shop representative publishes a report.
+
+VIN information may be shared with NHTSA when VIN decoding is requested.
+
+Information may also pass through independently configured networking or storage providers when a participating shop chooses to use those services.
+
+The application is not designed to sell inspection information or use it for targeted advertising.
+
+## 9. Children's Privacy
+
+TorquePoint DVI is professional automotive business software intended for authorized technicians and employees.
+
+The application is not directed toward children under 18 years of age.
+
+## 10. Changes to This Privacy Policy
+
+This Privacy Policy may be updated as TorquePoint DVI develops and additional features or services become available.
+
+Changes will be reflected on the publicly available Privacy Policy page, along with an updated effective date.
+
+## 11. Contact Information
+
+For questions about this Privacy Policy or the TorquePoint DVI application, contact:
+
+**Developer:** Darksilverjesse / TorquePoint DVI
+
+**Email:** capturepalsgame@gmail.com
+
+For questions concerning a particular vehicle inspection or customer record, please contact the automotive repair business that performed the inspection.
